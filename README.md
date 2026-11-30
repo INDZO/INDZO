@@ -12,14 +12,14 @@
 **Software Engineering Student | Full-Stack Developer**  
 I build full-stack web apps, from interface design to APIs and relational data models. My core stack is **React, ASP.NET Core, C#, and SQL**.
 
-[DIYAR client project](#diyar) · [Featured engineering](#featured-engineering) · [Academic & applied](#academic--applied-projects) · [Creative Lab](#creative-lab) · [Engineering stack](#engineering-stack) · [Live portfolio](https://hamzagicinas.vercel.app/) · [Resume](#resume--opportunities) · [GitHub projects](https://github.com/INDZO?tab=repositories) · [Contact](#contact)
+[REWEAR](#rewear) · [DIYAR](#diyar) · [Oranž](#oranž) · [ServisPro](#servispro) · [Featured engineering](#featured-engineering) · [Academic & applied](#academic--applied-projects) · [Creative Lab](#creative-lab) · [Engineering stack](#engineering-stack) · [Live portfolio](https://hamzagicinas.vercel.app/) · [Resume](#resume--opportunities) · [GitHub projects](https://github.com/INDZO?tab=repositories) · [Contact](#contact)
 
 ## Resume & Opportunities
 
 <table>
   <tr>
     <td>
-      🟠 <strong>One-page resume</strong><br>
+      🟠 <strong>Two-page resume</strong><br>
       Explore my education, technical skills, client work, and selected engineering projects.<br><br>
       <strong><a href="https://github.com/INDZO/INDZO/blob/main/resume/Inas_Hamzagic_Resume.pdf">View Resume ↗</a></strong>
       &nbsp;·&nbsp;
@@ -32,13 +32,21 @@ I build full-stack web apps, from interface design to APIs and relational data m
 
 ## Featured engineering
 
+### REWEAR
+
+**Level Up Academy · AI-powered wardrobe MVP**
+
+I delivered the functional MVP for digitizing clothes and recommending outfits. Our team collaborated on user discovery and RICE prioritization, and I compared two Gemini models and a rules-based fallback across 39 synthetic scenarios.
+
+[Product case study](https://github.com/INDZO/REWEAR-Product-Case-Study) · [Guest demo](https://rewear-pilot.onrender.com/)
+
 ### DIYAR
 
-**Independent client delivery · Real estate**
+**Freelance client project · Real estate**
 
-I handled client communication, prototyping, brand identity, and interface design. I built and delivered the property listing site, its admin tools, and Gemini-powered translation.
+I led delivery from requirements and branding through design, development, SEO, and launch. The site reported 399 Google Search clicks over three months, including 242 for the apartment rental page.
 
-[Visit the client website ↗](https://diyar.rs/) · [Engineering showcase ↗](https://github.com/INDZO/DIYAR-Showcase)
+[Visit the client website ↗](https://diyar.rs/) · [Product and engineering case study](https://github.com/INDZO/DIYAR-Showcase)
 
 <picture>
   <source media="(max-width: 560px)" srcset="assets/diyar-mobile.jpg">
@@ -49,11 +57,11 @@ I handled client communication, prototyping, brand identity, and interface desig
 
 **Software Engineering · Full-stack workshop booking**
 
-I built a React client and ASP.NET Core REST API for customers, workshops, and administrators, with SQL Server and EF Core behind the booking and service history flows.
+I independently defined the product, requirements, and project plan, then built the React client and ASP.NET Core API for drivers, workshops, and administrators.
 
 <img src="assets/servispro-booking.jpg" width="940" alt="ServisPro directory showing fictional workshops, service filters and booking actions.">
 
-[Source code ↗](https://github.com/INDZO/ServisPro-Source) · [Engineering documentation ↗](https://github.com/INDZO/Softversko-Inzenjerstvo-2026) · [Live frontend demo ↗](https://indzo-servispro-demo.vercel.app/) · Runs entirely in the browser with fictional data that resets on refresh.
+[Case study and source code](https://github.com/INDZO/ServisPro-Source) · [Engineering documentation ↗](https://github.com/INDZO/Softversko-Inzenjerstvo-2026) · [Live frontend demo ↗](https://indzo-servispro-demo.vercel.app/) · Browse fictional workshop listings and profiles.
 
 ### GiveBack
 
@@ -86,7 +94,7 @@ I built a browser-based desktop with apps, a dock, and a searchable Projects win
 
 ### Bitka Grid Chase
 
-**Artificial Intelligence** · React and Django Channels power a turn-based game that implements Minimax, alpha–beta pruning, A*, and Monte Carlo tree search.
+**Artificial Intelligence** · React and Django Channels power a turn-based game that implements Minimax, alpha-beta pruning, A*, and Monte Carlo tree search.
 
 [Source code ↗](https://github.com/INDZO/Bitka-Grid-Chase) · [Screenshot and local preview ↗](https://github.com/INDZO/Bitka-Grid-Chase#preview) · [Original Render demo ↗](https://bitka-upside-down.onrender.com/)
 
@@ -145,11 +153,11 @@ A scroll-led real-estate walkthrough for DIYAR, built with HTML, CSS, and JavaSc
 
 **AI-assisted study platform · Team project**
 
-We built an AI-assisted tool that turns course materials into structured study sessions. I proposed the concept we chose, tested the app, helped present the technical solution, and initiated the live QR-based demo. Our team placed first at the 2026 UNINP Hackathon.
+Our four-person team placed first among eight teams at UNI Hackathon 2026 with an AI-assisted study platform. I led product definition and feature prioritization, coordinated development tasks, tested the prototype, and helped present it.
 
 <img src="assets/oranz.jpg" width="740" alt="The Oranž team's public study platform homepage.">
 
-[Visit the team's product ↗](https://www.oranz.study/)
+[Product case study](https://github.com/INDZO/Oranz-Product-Case-Study) · [Visit the team's product ↗](https://www.oranz.study/)
 
 ## Engineering stack
 
@@ -167,11 +175,15 @@ We built an AI-assisted tool that turns course materials into structured study s
 | <picture><img src="assets/stack-data.svg" width="18" height="18" alt=""></picture> **Data & architecture** | SQL and relational modeling. Clean Architecture and CQRS in [GiveBack](#giveback). |
 | <picture><img src="assets/stack-workflow.svg" width="18" height="18" alt=""></picture> **Tools & workflow** | Git and GitHub for version control. AI-assisted prototyping and interface iteration in [InasOS](#inasos). |
 
-**Additional project experience** · TypeScript, PHP, Python, Angular, and Laravel.
+**Additional project experience** · TypeScript, PHP, Python, Next.js, Angular, and Laravel.
+
+**Product and AI practice** · User discovery, requirements, RICE prioritization, functional testing, and LLM integration and evaluation. Tools include Jira, Trello, Figma, Postman, and Google Search Console.
 
 ## About
 
-**Novi Pazar, Serbia** · Final-year Software Engineering student at the State University of Novi Pazar.
+**Novi Pazar, Serbia** · Final-year Software Engineering student at the State University of Novi Pazar. **Current GPA: 9.59/10.00.**
+
+I attended all 10 [Level Up Academy](https://www.dsi.rs/level-up-academy-program-za-studentkinje-i-studente-za-razvoj-vestina-buducnosti/) modules, organized by the Digital Serbia Initiative and UNDP Serbia, and took part in the EU-supported Smart Decisions workshop.
 
 Beyond web development, I work on desktop applications and enjoy exploring software architecture, algorithms, data structures, and practical uses of AI.
 
