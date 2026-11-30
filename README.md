@@ -12,7 +12,7 @@
 **Software Engineering Student | Full-Stack Developer**  
 I build full-stack web apps, from interface design to APIs and relational data models. My core stack is **React, ASP.NET Core, C#, and SQL**.
 
-[REWEAR](#rewear) · [DIYAR](#diyar) · [Oranž](#oranž) · [ServisPro](#servispro) · [Featured engineering](#featured-engineering) · [Academic & applied](#academic--applied-projects) · [Creative Lab](#creative-lab) · [Engineering stack](#engineering-stack) · [Live portfolio](https://hamzagicinas.vercel.app/) · [Resume](#resume--opportunities) · [GitHub projects](https://github.com/INDZO?tab=repositories) · [Contact](#contact)
+[REWEAR](#user-content-rewear) · [DIYAR](#user-content-diyar) · [Oranž](#user-content-oranž) · [ServisPro](#user-content-servispro) · [Featured engineering](#user-content-featured-engineering) · [Academic & applied](#user-content-academic--applied-projects) · [Creative Lab](#user-content-creative-lab) · [Engineering stack](#user-content-engineering-stack) · [Live portfolio](https://hamzagicinas.vercel.app/) · [Resume](#user-content-resume--opportunities) · [GitHub projects](https://github.com/INDZO?tab=repositories) · [Contact](#user-content-contact)
 
 ## Resume & Opportunities
 
@@ -172,8 +172,8 @@ Our four-person team placed first among eight teams at UNI Hackathon 2026 with a
 | --- | --- |
 | <picture><img src="assets/stack-frontend.svg" width="18" height="18" alt=""></picture> **Frontend** | React, JavaScript, HTML, and CSS for web interfaces. |
 | <picture><img src="assets/stack-backend.svg" width="18" height="18" alt=""></picture> **Backend & APIs** | C# and ASP.NET Core for REST APIs and application logic. |
-| <picture><img src="assets/stack-data.svg" width="18" height="18" alt=""></picture> **Data & architecture** | SQL and relational modeling. Clean Architecture and CQRS in [GiveBack](#giveback). |
-| <picture><img src="assets/stack-workflow.svg" width="18" height="18" alt=""></picture> **Tools & workflow** | Git and GitHub for version control. AI-assisted prototyping and interface iteration in [InasOS](#inasos). |
+| <picture><img src="assets/stack-data.svg" width="18" height="18" alt=""></picture> **Data & architecture** | SQL and relational modeling. Clean Architecture and CQRS in [GiveBack](#user-content-giveback). |
+| <picture><img src="assets/stack-workflow.svg" width="18" height="18" alt=""></picture> **Tools & workflow** | Git and GitHub for version control. AI-assisted prototyping and interface iteration in [InasOS](#user-content-inasos). |
 
 **Additional project experience** · TypeScript, PHP, Python, Next.js, Angular, and Laravel.
 
